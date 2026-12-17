@@ -1,16 +1,78 @@
-# React + Vite
+# NutriTrack – Food & Nutrition Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. Project Overview
 
-Currently, two official plugins are available:
+NutriTrack is a web-based food and nutrition analyzer that helps users explore and compare the nutritional information of various foods.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project uses the Korean Standard Food Composition Database to provide food information and nutritional insights through an interactive website.
 
-## React Compiler
+## 2. Main Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Home Dashboard:** Provides an overview of the food nutrition dataset.
+- **Food Search:** Allows users to search for foods and explore their nutritional information.
+- **Food Comparison:** Enables users to compare the nutritional values of two selected foods.
+- **Data Analysis:** Displays data analysis results through visualizations, including calorie analysis, macronutrient analysis, category comparison, and nutrient correlation.
 
-## Expanding the ESLint configuration
+## 3. Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- CSS
+- Python
+- Pandas
+- Matplotlib
+
+## 4. Dataset
+
+The project uses the Korean Standard Food Composition Database.
+
+- Original dataset: 50,000 records
+- Records with a 100g reference amount: 40,805
+- Processed dataset: 40,805 records
+- Nutritional information includes calories, protein, carbohydrates, fat, sugar, sodium, and other nutrients.
+
+Records with a 100g reference amount were selected for consistent nutritional comparisons. Missing values were preserved rather than automatically replaced with zero.
+
+## 5. Project Structure
+
+```text
+nutritrack/
+├── analysis/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── public/
+│   └── analysis/
+├── src/
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 6. How to Run Locally
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/sakra2974/nutritrack.git
+cd nutritrack
+npm install
+npm run dev
+```
+
+Open the local URL shown in the terminal to use the website.
+
+## 7. Deployment
+
+The website is deployed using Vercel.
+
+**Live Website:** https://nutritrack-sigma-lake.vercel.app/
+
+**GitHub Repository:** https://github.com/sakra2974/nutritrack
